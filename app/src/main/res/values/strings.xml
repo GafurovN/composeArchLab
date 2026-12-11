@@ -1,3 +1,23 @@
 <resources>
     <string name="app_name">ComposeArchLab</string>
+    <string name="tab_taste">Taste</string>
+    <string name="tab_news">News</string>
+    <string name="taste_title">Taste Picker</string>
+    <string name="all_genres">All</string>
+    <string name="like_artist">Like %1$s</string>
+    <string name="unlike_artist">Unlike %1$s</string>
+    <string name="likes_progress">%1$d of %2$d artists liked</string>
+    <string name="pick_artists">Pick %1$d artists you like</string>
+    <string name="continue_label">Continue</string>
+    <string name="later">Later</string>
+    <string name="sign_in">Sign in</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="welcome_email">Welcome, %1$s</string>
+    <string name="name">Name</string>
+    <string name="greeting">Hello, %1$s!</string>
+    <string name="whole_news">Whole News object</string>
+    <string name="title_and_subtitle">Title and subtitle</string>
+    <string name="view_count">Views: %1$d</string>
+    <string name="add_view">Add view</string>
 </resources>
